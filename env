@@ -1,0 +1,10 @@
+# Salin file ini menjadi .env lalu isi sesuai komputer/hosting Anda
+CI_ENVIRONMENT = production
+app.baseURL = 'http://localhost:8080/'
+
+database.default.hostname = localhost
+database.default.database = joyoboyo
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+database.default.port = 3306

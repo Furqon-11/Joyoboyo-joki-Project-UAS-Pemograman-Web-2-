@@ -1,0 +1,68 @@
+/* ============================================================
+   Gaya cetak laporan: latar putih, tanpa elemen navigasi
+   ============================================================ */
+@media print {
+    body,
+    .admin-body,
+    .admin-main,
+    .admin-content {
+        background: #fff !important;
+        color: #000 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .admin-wrap {
+        display: block !important;
+    }
+
+    .admin-sidebar,
+    .admin-topbar,
+    .no-print,
+    .wa-float,
+    .btn {
+        display: none !important;
+    }
+
+    .glass-card,
+    .stat-card {
+        background: #fff !important;
+        border: 1px solid #999 !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+        break-inside: avoid;
+    }
+
+    .text-white,
+    .text-muted-light,
+    .stat-value,
+    .gradient-text,
+    .price-tag,
+    h1, h2, h3, h4, h5, h6 {
+        color: #000 !important;
+        -webkit-text-fill-color: #000 !important;
+        text-shadow: none !important;
+        background: none !important;
+    }
+
+    .table-neon,
+    .table-neon th,
+    .table-neon td {
+        color: #000 !important;
+        border-color: #999 !important;
+    }
+
+    .print-header {
+        display: block !important;
+        margin-bottom: 1rem;
+    }
+
+    .print-header h2 {
+        font-size: 1.2rem;
+    }
+
+    a {
+        color: #000 !important;
+        text-decoration: none !important;
+    }
+}
